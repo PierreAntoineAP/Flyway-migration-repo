@@ -1,0 +1,8 @@
+SET QUOTED_IDENTIFIER ON
+GO
+SET ANSI_NULLS ON
+GO
+CREATE VIEW [HumanResources].[vw_Test]
+AS
+SELECT dbo.fn_Test() AS Result
+GO
